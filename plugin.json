@@ -1,0 +1,10 @@
+{
+  "name": "google-sheets-mcp",
+  "version": "1.0.0",
+  "description": "Read, write, format, and manage Google Sheets directly from Claude. 14 tools covering cell formatting, conditional formatting, data validation, tab management, sorting, and structural edits.",
+  "author": {
+    "name": "Stephen Pierson",
+    "email": "sapierso@gmail.com"
+  },
+  "keywords": ["google-sheets", "spreadsheet", "mcp", "formatting", "cowork"]
+}
