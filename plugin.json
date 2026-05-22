@@ -1,10 +1,10 @@
 {
   "name": "google-sheets-mcp",
-  "version": "1.0.0",
-  "description": "Read, write, format, and manage Google Sheets directly from Claude. 14 tools covering cell formatting, conditional formatting, data validation, tab management, sorting, and structural edits.",
+  "version": "2.0.0",
+  "description": "Read, write, format, and manage Google Sheets directly from Claude. 43 tools across data, formatting (incl. inline rich text), structure, charts, filters, pivot tables, validation, notes, hyperlinks, CSV export, spreadsheet creation, and range clearing. Sheets-only OAuth scope — no Drive access.",
   "author": {
     "name": "Stephen Pierson",
     "email": "sapierso@gmail.com"
   },
-  "keywords": ["google-sheets", "spreadsheet", "mcp", "formatting", "cowork"]
+  "keywords": ["google-sheets", "spreadsheet", "mcp", "formatting", "claude", "cowork"]
 }
